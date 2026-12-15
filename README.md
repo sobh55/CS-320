@@ -1,5 +1,71 @@
 # CS 320 Software Testing, Automation, and Quality Assurance
 
+## Java Contact Management and Automated Testing
+
+A Java-based contact management service developed to demonstrate object-oriented programming, automated unit testing, input validation, and software quality assurance.
+
+## Technologies Used
+
+- Java
+- JUnit 5
+- Eclipse IDE
+- Git and GitHub
+- HashMap Data Structure
+
+## Key Features
+
+- Add, retrieve, update, and delete contact records.
+- Store contact records using a HashMap.
+- Prevent duplicate contact identifiers.
+- Maintain immutable contact IDs.
+- Validate names, phone numbers, and addresses.
+- Handle invalid inputs through exception handling.
+
+## Automated Testing
+
+The repository contains 22 JUnit 5 test cases covering:
+
+- Contact creation and field validation.
+- Contact service operations.
+- Duplicate contact detection.
+- Invalid and null inputs.
+- Phone number format validation.
+- Missing contact records.
+
+## Technical Skills Demonstrated
+
+- Object-oriented programming
+- Automated unit testing
+- Data structures
+- Requirements-based testing
+- Debugging and troubleshooting
+- Exception handling
+- Software quality assurance
+
+## How to Run Tests
+
+1. Import the Java files into an Eclipse Java project.
+2. Place the files inside the contact package.
+3. Add JUnit 5 to the project build path.
+4. Run ContactTest.java and ContactServiceTest.java as JUnit tests.
+
+## Future Improvements
+
+- Expand boundary-value testing.
+- Implement persistent database storage.
+- Add integration testing.
+- Measure code coverage using JaCoCo.
+- Integrate automated testing with GitHub Actions.
+
+## Author
+
+Helal Sobh
+Bachelor of Science in Computer Science
+Southern New Hampshire University
+Expected Graduation: April 2027
+
+---
+
 ## Portfolio Reflection
 
 ### How can I ensure that my code, program, or software is functional and secure?
